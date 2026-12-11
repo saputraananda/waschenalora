@@ -52,7 +52,12 @@ const locations = [
   { 
     name: 'Waschen Laundry Legenda Wisata', 
     url: 'https://maps.app.goo.gl/MwwvgKfC1WB7w26F6', 
-    address: 'Wanaherang, Kec. Gunung Putri, Kabupaten Bogor' 
+    address: 'Wanaherang, Kec. Gunung Putri, Kabupaten Bogor'
+  },
+  {
+    name: 'Waschen Laundry Transyogi',
+    url: 'https://maps.app.goo.gl/3ZeShjKMG5z6h4zQ8',
+    address: 'Jl. Trace Yogie Jl. Alternatif Cibubur'
   },
 ];
 
